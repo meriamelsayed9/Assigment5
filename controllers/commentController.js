@@ -1,6 +1,6 @@
 const { Comment, User, Post } = require("../models/associations");
 const { Op } = require("sequelize");
-// 1. POST /comments
+
 const createBulkComments = async (req, res) => {
   try {
     const { comments } = req.body;
