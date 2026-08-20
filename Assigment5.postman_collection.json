@@ -1,0 +1,1819 @@
+{
+  "info": {
+    "_postman_id": "94498f05-f710-4a9c-9d7f-93f69bcbd79c",
+    "name": "Assigment5",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56828098",
+    "_collection_link": "https://go.postman.co/collection/56828098-94498f05-f710-4a9c-9d7f-93f69bcbd79c?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "signup",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Ahmed\",\r\n  \"email\": \"ahmed@gmail.com\",\r\n  \"password\": \"1234567\",\r\n  \"role\": \"user\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/signup",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "signup"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "signup",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Ahmed\",\r\n  \"email\": \"ahmed@gmail.com\",\r\n  \"password\": \"1234567\",\r\n  \"role\": \"user\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/signup",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "signup"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "209"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"d1-nEswMw0ZxlKM2OLkLTmEKNaBr6k\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:00:22 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"User created successfully\",\n    \"user\": {\n        \"id\": 7,\n        \"name\": \"Ahmed\",\n        \"email\": \"ahmed@gmail.com\",\n        \"password\": \"1234567\",\n        \"role\": \"user\",\n        \"updatedAt\": \"2026-08-20T18:00:22.935Z\",\n        \"createdAt\": \"2026-08-20T18:00:22.935Z\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "dublicate email",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Ali\",\r\n  \"email\": \"ahmed@gmail.com\",\r\n  \"password\": \"1234567\",\r\n  \"role\": \"user\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/signup",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "signup"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "signup validate",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Ali\",\r\n  \"email\": \"ahmed@gmail.com\",\r\n  \"password\": \"1234567\",\r\n  \"role\": \"user\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/signup",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "signup"
+              ]
+            }
+          },
+          "status": "Conflict",
+          "code": 409,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "34"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"22-0vInFX57D0463enA/zkOEgxNZXU\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:01:23 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Email already exists\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "create first post",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"my  first post \",\r\n  \"content\": \"This is my first post.\",\r\n  \"userId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/posts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "posts"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "response",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"my  first post \",\r\n  \"content\": \"This is my first post.\",\r\n  \"userId\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/posts",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "posts"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "205"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"cd-jkslzXY6Vx85w+wV5ZWZVEQMcCA\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:09:37 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Post created successfully\",\n    \"post\": {\n        \"id\": 3,\n        \"title\": \"my  first post \",\n        \"content\": \"This is my first post.\",\n        \"userId\": 1,\n        \"updatedAt\": \"2026-08-20T18:09:37.903Z\",\n        \"createdAt\": \"2026-08-20T18:09:37.903Z\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "create second post Copy",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"new Post\",\r\n  \"content\": \"Test\",\r\n  \"userId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/posts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "posts"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "create second post Copy",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"new Post\",\r\n  \"content\": \"Test\",\r\n  \"userId\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/posts",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "posts"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "180"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"b4-2wUSLp3zsQSDFonvj9+AZnm506A\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:57:51 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Post created successfully\",\n    \"post\": {\n        \"id\": 6,\n        \"title\": \"new Post\",\n        \"content\": \"Test\",\n        \"userId\": 1,\n        \"updatedAt\": \"2026-08-20T18:57:51.074Z\",\n        \"createdAt\": \"2026-08-20T18:57:51.074Z\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "update user by pk",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Habiba\",\r\n  \"email\": \"Habiba@gmail.com\",\r\n  \"age\": 20,\r\n  \"role\": \"user\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "update user by pk",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Habiba\",\r\n  \"email\": \"Habiba@gmail.com\",\r\n  \"age\": 20,\r\n  \"role\": \"user\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "212"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"d4-0h5pb0Wq7t3gu2v8PXBDL8IRb2A\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:13:16 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"User updated successfully\",\n    \"user\": {\n        \"id\": 1,\n        \"name\": \"Habiba\",\n        \"email\": \"Habiba@gmail.com\",\n        \"password\": \"23456678\",\n        \"role\": \"user\",\n        \"createdAt\": \"2026-08-20T17:14:32.000Z\",\n        \"updatedAt\": \"2026-08-20T18:13:16.398Z\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "find by email",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/users/by-email?email=ahmed@gmail.com",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "by-email"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "ahmed@gmail.com"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "find by email",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/users/by-email?email=ahmed@gmail.com",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "by-email"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "ahmed@gmail.com"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "162"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"a2-7zbJZn2+z2nqXjTkGdpIsrQM46w\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:28:40 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 7,\n    \"name\": \"Ahmed\",\n    \"email\": \"ahmed@gmail.com\",\n    \"password\": \"1234567\",\n    \"role\": \"user\",\n    \"createdAt\": \"2026-08-20T18:00:22.000Z\",\n    \"updatedAt\": \"2026-08-20T18:00:22.000Z\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "find by new email",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/users/by-email?email=farida@gmail.com",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "by-email"
+          ],
+          "query": [
+            {
+              "key": "email",
+              "value": "farida@gmail.com"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "find by new email",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/users/by-email?email=farida@gmail.com",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "by-email"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "farida@gmail.com"
+                }
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "28"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1c-ZEVVcvtFhxKX/QUvVKqKxwGbbNA\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:29:47 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"User not found\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "getuserby id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/user/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "user",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "getuser",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/user/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "user",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "151"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"97-I0KymPnMlKGM1DQBN6FgoDxgEZc\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:30:44 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 1,\n    \"name\": \"Habiba\",\n    \"email\": \"Habiba@gmail.com\",\n    \"password\": \"23456678\",\n    \"createdAt\": \"2026-08-20T17:14:32.000Z\",\n    \"updatedAt\": \"2026-08-20T18:13:16.000Z\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "create post",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"my  third post \",\r\n  \"content\": \"This is my third post.\",\r\n  \"userId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/posts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "posts"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "create post",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"my  third post \",\r\n  \"content\": \"This is my third post.\",\r\n  \"userId\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/posts",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "posts"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "205"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"cd-ZQdNcJ0MQpOmxVoryxhxj+TBfw0\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:51:03 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Post created successfully\",\n    \"post\": {\n        \"id\": 5,\n        \"title\": \"my  third post \",\n        \"content\": \"This is my third post.\",\n        \"userId\": 1,\n        \"updatedAt\": \"2026-08-20T18:51:03.222Z\",\n        \"createdAt\": \"2026-08-20T18:51:03.222Z\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "delete post by id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"userId\": 2\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/posts/6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "posts",
+            "6"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "delete post by id",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"userId\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/posts/6",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "posts",
+                "6"
+              ]
+            }
+          },
+          "status": "Forbidden",
+          "code": 403,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "48"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"30-E5IuU3fwaALZIVTMrbutXA8ar9k\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:59:43 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"You are not the owner of this post\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "get all data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/posts/details",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "posts",
+            "details"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get all data",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/posts/details",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "posts",
+                "details"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "159"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"9f-vd3XIQGphBHLNbAHp+fHEfI/e60\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 18:55:10 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"id\": 3,\n        \"title\": \"my  first post \",\n        \"User\": {\n            \"id\": 1,\n            \"name\": \"Habiba\"\n        },\n        \"Comments\": []\n    },\n    {\n        \"id\": 4,\n        \"title\": \"Second Post\",\n        \"User\": {\n            \"id\": 1,\n            \"name\": \"Habiba\"\n        },\n        \"Comments\": []\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "posts and comment count",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "create comments",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"comments\": [\r\n    {\r\n      \"content\": \"This is the first comment.\",\r\n      \"postId\": 4,\r\n      \"userId\": 4\r\n    },\r\n    {\r\n      \"content\": \"Amazing post!\",\r\n      \"postId\": 6,\r\n      \"userId\": 4\r\n    },\r\n    {\r\n      \"content\": \"I totally agree with this post.\",\r\n      \"postId\": 3,\r\n      \"userId\": 1\r\n    },\r\n    {\r\n      \"content\": \"Thanks for sharing your thoughts.\",\r\n      \"postId\": 2,\r\n      \"userId\": 1\r\n    },\r\n    {\r\n      \"content\": \"Looking forward to more posts like this!\",\r\n      \"postId\": 1,\r\n      \"userId\": 1\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/comments",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "create comments",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"comments\": [\r\n    {\r\n      \"content\": \"This is the first comment.\",\r\n      \"postId\": 4,\r\n      \"userId\": 4\r\n    },\r\n    {\r\n      \"content\": \"Amazing post!\",\r\n      \"postId\": 6,\r\n      \"userId\": 4\r\n    },\r\n    {\r\n      \"content\": \"I totally agree with this post.\",\r\n      \"postId\": 3,\r\n      \"userId\": 1\r\n    },\r\n    {\r\n      \"content\": \"Thanks for sharing your thoughts.\",\r\n      \"postId\": 2,\r\n      \"userId\": 1\r\n    },\r\n    {\r\n      \"content\": \"Looking forward to more posts like this!\",\r\n      \"postId\": 1,\r\n      \"userId\": 1\r\n    }\r\n  ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/comments",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "comments"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "31"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1f-636kgEyBXHCQtNncopCH1YO3yiE\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 19:13:29 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"comments created.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "update comments",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"userId\": 4,\r\n  \"content\": \"updated\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/comments/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "update comments",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"userId\": 4,\r\n  \"content\": \"updated\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/comments/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "comments",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "30"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1e-UdlfrU1TnSDqgZ+IL/YP0HF15Is\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 19:16:09 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Comment updated.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "comment not authorized",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"userId\": 3,\r\n  \"content\": \"updated\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/comments/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "update comment",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"userId\": 3,\r\n  \"content\": \"updated\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/comments/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "comments",
+                "1"
+              ]
+            }
+          },
+          "status": "Forbidden",
+          "code": 403,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "60"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"3c-Cwy9UPR44fFdpRX4XYWagA5ZqKw\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 19:17:25 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"You are not authorized to update this comment.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "comment not found",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"userId\": 1,\r\n  \"content\": \"updated\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/comments/4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments",
+            "4"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"userId\": 1,\r\n  \"content\": \"updated\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/comments/4",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "comments",
+                "4"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "32"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"20-b/nlyJrAyE+y3BF+V5/2adXR3DM\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 19:19:22 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"comment not found.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "find or create",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"postId\": 1,\r\n  \"userId\": 2,\r\n  \"content\": \"This is a sample comment\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/comments/find-or-create",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments",
+            "find-or-create"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"postId\": 1,\r\n  \"userId\": 2,\r\n  \"content\": \"This is a sample comment\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/comments/find-or-create",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "comments",
+                "find-or-create"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "174"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"ae-cJuLM6Uz8ZxiEXG/nW4rGoGWAOk\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 19:21:45 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"comment\": {\n        \"id\": 13,\n        \"content\": \"This is a sample comment\",\n        \"postId\": 1,\n        \"userId\": 2,\n        \"createdAt\": \"2026-08-20T19:20:59.000Z\",\n        \"updatedAt\": \"2026-08-20T19:20:59.000Z\"\n    },\n    \"created\": false\n}"
+        }
+      ]
+    },
+    {
+      "name": "find or create2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"postId\": 3,\r\n  \"userId\": 2,\r\n  \"content\": \"This is a new comment\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/comments/find-or-create",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments",
+            "find-or-create"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"postId\": 3,\r\n  \"userId\": 2,\r\n  \"content\": \"This is a new comment\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/comments/find-or-create",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "comments",
+                "find-or-create"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "170"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"aa-mBj4wRd9KW/NEFym4RkX3+eAvnI\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 19:22:55 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"comment\": {\n        \"id\": 14,\n        \"postId\": 3,\n        \"userId\": 2,\n        \"content\": \"This is a new comment\",\n        \"updatedAt\": \"2026-08-20T19:22:55.859Z\",\n        \"createdAt\": \"2026-08-20T19:22:55.859Z\"\n    },\n    \"created\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "search",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/comments/search?word=important",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "word",
+              "value": "important"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "search2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/comments/search?word=this",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "word",
+              "value": "this"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/comments/search?word=this",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "comments",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "word",
+                  "value": "this"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "780"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"30c-NUeGolsQoEnOpWMuKK4GPi+UZ5M\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 19:24:39 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"count\": 5,\n    \"comments\": [\n        {\n            \"id\": 8,\n            \"content\": \"This is the first comment.\",\n            \"postId\": 4,\n            \"userId\": 4,\n            \"createdAt\": \"2026-08-20T19:13:29.000Z\",\n            \"updatedAt\": \"2026-08-20T19:13:29.000Z\"\n        },\n        {\n            \"id\": 10,\n            \"content\": \"I totally agree with this post.\",\n            \"postId\": 3,\n            \"userId\": 1,\n            \"createdAt\": \"2026-08-20T19:13:29.000Z\",\n            \"updatedAt\": \"2026-08-20T19:13:29.000Z\"\n        },\n        {\n            \"id\": 12,\n            \"content\": \"Looking forward to more posts like this!\",\n            \"postId\": 1,\n            \"userId\": 1,\n            \"createdAt\": \"2026-08-20T19:13:29.000Z\",\n            \"updatedAt\": \"2026-08-20T19:13:29.000Z\"\n        },\n        {\n            \"id\": 13,\n            \"content\": \"This is a sample comment\",\n            \"postId\": 1,\n            \"userId\": 2,\n            \"createdAt\": \"2026-08-20T19:20:59.000Z\",\n            \"updatedAt\": \"2026-08-20T19:20:59.000Z\"\n        },\n        {\n            \"id\": 14,\n            \"content\": \"This is a new comment\",\n            \"postId\": 3,\n            \"userId\": 2,\n            \"createdAt\": \"2026-08-20T19:22:55.000Z\",\n            \"updatedAt\": \"2026-08-20T19:22:55.000Z\"\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "get the newst",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "get comment by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/comments/details/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments",
+            "details",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get comment by id",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/comments/details/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "comments",
+                "details",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "172"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"ac-sZC/un6sQQVIkSRTJGhoNz7mlKw\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 19:34:05 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": 1,\n    \"content\": \"updated\",\n    \"postId\": 1,\n    \"userId\": 4,\n    \"createdAt\": \"2026-08-20T17:24:39.000Z\",\n    \"updatedAt\": \"2026-08-20T19:16:09.000Z\",\n    \"User\": {\n        \"id\": 4,\n        \"name\": \"Mariam\"\n    },\n    \"Post\": null\n}"
+        }
+      ]
+    },
+    {
+      "name": "get another comment by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/comments/details/15",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "comments",
+            "details",
+            "15"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get another comment by id",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/comments/details/15",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "comments",
+                "details",
+                "15"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "32"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"20-b/nlyJrAyE+y3BF+V5/2adXR3DM\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 20 Aug 2026 19:35:03 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"comment not found.\"\n}"
+        }
+      ]
+    }
+  ]
+}
